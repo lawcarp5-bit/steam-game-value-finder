@@ -5,7 +5,7 @@ My app helps gamers decide which games to buy by comparing different prices, the
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
 
 ## Problem
-The problem is gamers have so many different games to choose from. This can make the buyers feel uncomfortable or even overwhelmed when trying to decide between games. My app takes games and puts them into categories to best fit what you need. Then you make your buying decision then.
+The problem is gamers have so many different games to choose from. This can make the buyers feel uncomfortable or even overwhelmed when trying to decide between games. My app takes games and puts them into categories to best fit what you need based of genre and hours of play. Then you make your buying decision then.
 ## What it does
 My app answers three questions:
 1. **Sub-question 1:** Which action games have the best ratings regardless of price?
