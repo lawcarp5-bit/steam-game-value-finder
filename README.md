@@ -17,7 +17,9 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 - Python and pandas, in Google Colab
-- Coming soon: CheapShark
+- Google Colab for development
+- CheapShark API for retailer price comparisons
+- Requests library for accessing the API
 
 ## How to run it
 
