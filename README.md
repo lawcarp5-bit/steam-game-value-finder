@@ -13,6 +13,7 @@ The application answers three main questions:
 1. **Sub-question 1:** Which action games have the best ratings regardless of price? Ranks action games based on the percentage of positive player reviews.
 2. **Sub-question 2:** Which games offer the most gameplay per dollar? Calculates and ranks games based on the amount of gameplay users receive for their money.
 3. **Sub-question 3:** Which strategy games have the highest player ratings? Identifies the highest-rated strategy games based on player reviews.
+
 The application also integrates the CheapShark API to retrieve retailer prices for selected games and calculate their gameplay value. These results allow gamers to compare their options and make purchasing decisions based on their individual preferences and budget.
 ## Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
