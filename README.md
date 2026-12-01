@@ -19,7 +19,7 @@ The application also integrates the CheapShark API to retrieve retailer prices f
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
 
 ## Built with
-- Python and pandas, in Google Colab
+- Python and pandas for data analysis
 - Google Colab for development
 - CheapShark API for retailer price comparisons
 - Requests library for accessing the API
@@ -53,7 +53,7 @@ I used AI tools: Yes
 
 Tools: ChatGPT
 
-What I asked: I asked chat to help fix my codes to the sub questions and also to help link CheapShark
+What I asked: I asked ChatGPT to write Python code to answer my three sub-questions, help integrate the CheapShark API, create a class, and troubleshoot errors throughout the project.
 
 What I added, changed, or fixed in the AI's output: The AI kept only giving me the top game, so I changed it to the top 10 just in case a player already has the game or has played it. I also went side by side with it connecting to CheapShark so I could learn how to set it up.
 
