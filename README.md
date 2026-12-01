@@ -32,10 +32,23 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 No downloads or API keys are required.
 
 ## Example output
-Coming soon
+
+| Category | Game | Result |
+| Best-rated action game | HoloCure | 99% positive rating |
+| Most gameplay per dollar | Killing Floor 2 | 182.68 hours per dollar |
+| Best-rated strategy game | Balatro | 98% positive rating |
+
+These results are based on the March 2025 Steam dataset. The data list the top 10 games
+The CheapShark API also provides retailer prices to help
+gamers make purchasing decisions.
 
 ## AI Use Disclosure
-Coming soon
+I used AI tools: Yes
+Tools: Chap GPT
+What I asked: I asked chat to help fix my codes to the sub questions and also to help link CheapShark
+What I added, changed, or fixed in the AI's output: The AI kept only giving me the top game, so I changed it to the top 10 just in case a player already has the game or has played it. I also went side by side with it connecting to CheapShark so I could learn how to set it up.
+What I designed and wrote entirely myself: I independently selected the dataset, developed the project idea, and created the three sub-questions. I worked with AI to ensure the code aligned with my project goals and helped answer each of my sub-questions.
+I understand every line of code I am submitting: Yes
 
 ## Author
-Lawrence Carpenter
+Lawrence Carpenter 4600 Fall '26
