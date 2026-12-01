@@ -37,8 +37,11 @@ No downloads or API keys are required.
 ## Example output
 
 | Category | Game | Result |
+
 | Best-rated action game | HoloCure | 99% positive rating |
+
 | Most gameplay per dollar | Killing Floor 2 | 182.68 hours per dollar |
+
 | Best-rated strategy game | Balatro | 98% positive rating |
 
 These results are based on the March 2025 Steam dataset. The data list the top 10 games
