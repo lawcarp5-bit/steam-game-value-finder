@@ -8,7 +8,11 @@ My app helps gamers decide which games to buy by comparing different prices, the
 The problem is gamers have so many different games to choose from. This can make the buyers feel uncomfortable or even overwhelmed when trying to decide between games. My app takes games and puts them into categories to best fit what you need based on genre and hours of play. Then you make your buying decision then.
 ## What it does
 PlayWise analyzes a dataset of 1,000 Steam games to help gamers make more informed purchasing decisions based on player ratings, price, and average gameplay hours.
+## Live Web App
 
+[Launch PlayWise](https://playwise.streamlit.app/)
+
+PlayWise is also available as an interactive web application built with Streamlit. Users can select a category and view the top 10 recommended games without running any Python code.
 The application answers three main questions:
 1. **Sub-question 1:** Which action games have the best ratings regardless of price? Ranks action games based on the percentage of positive player reviews.
 2. **Sub-question 2:** Which games offer the most gameplay per dollar? Calculates and ranks games based on the amount of gameplay users receive for their money.
@@ -23,7 +27,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Google Colab for development
 - CheapShark API for retailer price comparisons
 - Requests library for accessing the API
-
+- Streamlit for the interactive web application
 ## How to run it
 
 1. Open the project notebook in Google Colab using the link below.
@@ -53,11 +57,11 @@ I used AI tools: Yes
 
 Tools: ChatGPT
 
-What I asked: I asked ChatGPT to write Python code to answer my three sub-questions, help integrate the CheapShark API, create a class, and troubleshoot errors throughout the project.
+What I asked: I asked ChatGPT to write Python code to answer my three sub-questions, help integrate the CheapShark API, create a class, and fix errors in the project. I also used ChatGPT to help make my Python functions into the web application.
 
 What I added, changed, or fixed in the AI's output: The AI kept only giving me the top game, so I changed it to the top 10 just in case a player already has the game or has played it. I also went side by side with it connecting to CheapShark so I could learn how to set it up.
 
-What I designed and wrote entirely myself: I independently selected the dataset, developed the project idea, and created the three sub-questions. I worked with AI to ensure the code aligned with my project goals and helped answer each of my sub-questions.
+What I designed and wrote entirely myself: I got the dataset, developed the project idea, and created my three sub-questions. I worked with AI to ensure the code ran smooth with my project goals and helped answer my sub-questions.
 
 I understand every line of code I am submitting: Yes
 
