@@ -7,11 +7,13 @@ My app helps gamers decide which games to buy by comparing different prices, the
 ## Problem
 The problem is gamers have so many different games to choose from. This can make the buyers feel uncomfortable or even overwhelmed when trying to decide between games. My app takes games and puts them into categories to best fit what you need based of genre and hours of play. Then you make your buying decision then.
 ## What it does
-My app answers three questions:
-1. **Sub-question 1:** Which action games have the best ratings regardless of price?
-2. **Sub-question 2:** Which games offer the most gameplay per dollar?
-3. **Sub-question 3:** Which Strategy games have the highest player ratings?
+PlayWise analyzes a dataset of 1,000 Steam games to help gamers make more informed purchasing decisions based on player ratings, price, and average gameplay hours.
 
+The application answers three main questions:
+1. **Sub-question 1:**Which action games have the best ratings regardless of price? Ranks action games based on the percentage of positive player reviews.
+2. **Sub-question 2:**Which games offer the most gameplay per dollar? Calculates and ranks games based on the amount of gameplay users receive for their money.
+3. **Sub-question 3:**Which strategy games have the highest player ratings? Identifies the highest-rated strategy games based on player reviews.
+The application also integrates the CheapShark API to retrieve retailer prices for selected games and calculate their gameplay value. These results allow gamers to compare their options and make purchasing decisions based on their individual preferences and budget.
 ## Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
 
