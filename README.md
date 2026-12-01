@@ -20,7 +20,14 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Coming soon: CheapShark
 
 ## How to run it
-Coming soon
+
+1. Open the project notebook in Google Colab using the link below.
+2. Click Runtime and select Run all.
+3. View the results for each sub-question and the final recommendation.
+
+[Open in Google Colab](https://colab.research.google.com/github/lawcarp5-bit/steam-game-value-finder/blob/main/https_github_com_lawcarp5_bit_steam_game_value_finder.ipynb)
+
+No downloads or API keys are required.
 
 ## Example output
 Coming soon
